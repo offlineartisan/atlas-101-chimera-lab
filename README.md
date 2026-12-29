@@ -1,10 +1,16 @@
 # atlas-101-chimera-lab
 
-Physical vocal-tract synth modeling lungs, folds, tract, lips & nose for vowels, words & wet clicks
+**Tongue clicks** · Sculpt tongue clicks and vocal percussion.
+
+![Atlas 101 Tongue clicks CLAP editor with Tongue, Lips, Clicks and Nose controls](docs/screenshot.png)
+
+[More in Voices and winds](https://github.com/offlineartisan/gedk-atlas#voices-and-winds) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [Franzlazarus/chimera-lab](https://github.com/Franzlazarus/chimera-lab) (MIT) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Physical vocal-tract synth modeling lungs, folds, tract, lips & nose for vowels, words & wet clicks
 
 ## Download (Linux & macOS CLAP)
 
